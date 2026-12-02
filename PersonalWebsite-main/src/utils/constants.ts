@@ -10,27 +10,27 @@ export const AboutList = [
   {
     topic: "About me",
     role: "About me",
-    bullets: ["My name is Ahmed, and I'm a software engineer with a strong passion for learning new technologies and working on impactful projects.",
-      "Aside from software engineering, I enjoy reading, playing board games, and spending time with family and friends.",
-      "Reach out to talk about any of these topics :)"
+    bullets: ["I'm a software engineer with a strong passion for learning and working on impactful projects.",
+      "Aside from software, I enjoy reading, playing board games, and spending time with family and friends.",
+      
     ],
     
   },
   {
     topic: "Skills",
     role: "My skills",
-    bullets: ["• Languages: C/C++, C#, Python, HTML/CSS, JS/TS, PHP, SQL, Java, ARM Assembly.",
-      "• Frameworks & Libraries: React, Express, Tailwind, Bootstrap, Expo, Django, Django REST, WPF, ASP.NET, .NET Framework. ",
-      "• Platforms & Tools: Git/GitHub, PostgreSQL, MySQL, Linux, Azure, Postman, Selenium, Shell, NodeJS, CodeWarrior, Azure DevOps, Lucidchart, Logisim, Figma, IIS,Microsoft 365.",
+    bullets: ["• Languages: C/C++, C#, Python, HTML/CSS, JS/TS, PHP, SQL, ARM Assembly.",
+      "• Frameworks & Libraries: React, Tailwind, Django/Django REST, .NET Framework. ",
+      "• Platforms & Tools: Git/GitHub, PostgreSQL, Linux, Azure, Postman, Selenium, NodeJS, Azure DevOps, Lucidchart, Figma, IIS, Microsoft 365.",
     ],
   },
   {
     topic: "Education",
     role: "Education",
-    bullets: ["McMaster University - Hamilton, ON⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀Sep 2026 - Apr 2028 ⠀⠀• Software Engineering Technology. ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀• "
+    bullets: ["McMaster University - Hamilton, ON⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀Apr 2028 ⠀⠀• Software Engineering Technology. ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀• Member of Google Developer Student Club."
     ],
     mobileBullets: [
-      "McMaster University: Software Engineering Technology."
+      "McMaster University - Software Engineering Technology"
     ],
     
   },
@@ -76,7 +76,7 @@ export const ProjectList = [
       "Python",
       "NextJS",
       "Django REST",
-      "Bootstrap",
+      "Tailwind",
       "PostgreSQL",
       "Git",
     ],
@@ -98,19 +98,19 @@ export const ProjectList = [
     text: "A group-based goal tracking app that uses gamification and AI verification to help users complete goals and build habits through social accountability and collaborative progress tracking.",
     url: "https://setprojectday.ca/post/2026/squadquest/",
   },
-  // {
-  //   name: "MyGallery",
-  //   skills: [
-  //     "Python",
-  //     "Django",
-  //     "JavaScript",
-  //     "Bootstrap",
-  //     "Git",
-  //   ],
-  //   timeline: "Jan 2026",
-  //   text: "A gallery/photo sharing web app for people to share their photos and interact with other users.",
-  //   url: "https://github.com/ahmedalmoune/Gallery",
-  // },
+  {
+    name: "MyGallery",
+    skills: [
+      "Python",
+      "Django",
+      "JavaScript",
+      "Bootstrap",
+      "Git",
+    ],
+    timeline: "Dec 2025",
+    text: "A gallery/photo sharing web app for people to share their photos and interact with other users.",
+    url: "https://github.com/ahmedalmoune/MyGallery",
+  },
   // {
   //   name: "Dev Web Server",
   //   skills: [
@@ -123,17 +123,17 @@ export const ProjectList = [
   //   text: "A lightweight web server for developers to test their network applications during development.",
   //   url: "https://github.com/ahmedalmoune/Web-Server",
   // },
-    {
-    name: "RealiableUDP (Academic)",
-    skills: [
-      "C++",
-      "UDP",
-      "MD5",
-      "Git",
-    ],
-    timeline: "Dec 2025",
-    text: "An implementation of UDP made reliable using packet sequencing, acknowledgment, retransmission, and MD5 checksums to ensure data integrity and order.",
-    url: "https://github.com/ahmedalmoune/ReliableUDP",
-  },
+  //   {
+  //   name: "RealiableUDP",
+  //   skills: [
+  //     "C++",
+  //     "UDP",
+  //     "MD5",
+  //     "Git",
+  //   ],
+  //   timeline: "Dec 2025",
+  //   text: "An implementation of UDP made reliable using packet sequencing, acknowledgment, retransmission, and MD5 checksums to ensure data integrity and order.",
+  //   url: "https://github.com/ahmedalmoune/ReliableUDP",
+  // },
 
 ];
